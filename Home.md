@@ -1,1 +1,2 @@
-Welcome to the Sotsuron wiki!
+### 議事録
+- [[2019 12 17 meeting|2019 12 17 meeting]]
