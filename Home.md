@@ -2,7 +2,11 @@
 - [[仕様書|仕様書]]..大まかな方針
 
 ### キーワード/キーフレーズ抽出手法
+- [[TF|TF]]
+- [[TFIDF|TFIDF]]
 - [[EmbedRank|EmbedRank]]
+- [[TopicRank|TopicRank]]
+- [[MultipartiteRank|MultipartiteRank]]
 - [[PacSum|PacSum]]
 
 ## 調査
